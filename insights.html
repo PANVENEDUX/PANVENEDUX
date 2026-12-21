@@ -354,6 +354,33 @@
   .insight-index { max-width:100%; }
 }
 </style>
+<style>
+/* Editorial photography: intrinsic sizes reserve space before each image loads. */
+.insight-card .insight-card-photo {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  margin:0 0 22px;
+  background:var(--navy);
+}
+.insight-feature-photo {
+  margin:10px 0 28px;
+}
+.insight-feature-photo img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  background:var(--navy);
+}
+@media (max-width:780px) {
+  .insight-card .insight-card-photo { margin-bottom:18px; }
+  .insight-feature-photo { margin-bottom:22px; }
+}
+</style>
 </head>
 <body>
 
@@ -391,18 +418,21 @@
 </section><div class="page-body"><div class="page-body-inner insight-index">
     <p class="intro-copy">Selected perspectives and practical guidance on the art of strategic communication, judgement and speech in consequential settings.</p>
     <div class="insight-grid"><article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/strategic-communication-600.webp" srcset="/images/insights/strategic-communication-600.webp 600w, /images/insights/strategic-communication-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Wood-panelled meeting room with a polished table, leather chairs and tall sash windows" loading="lazy" decoding="async" />
   <p class="insight-category">Strategic communications</p>
   <h2><a href="/strategic-communication.html">Strategic communication begins before you speak</a></h2>
   <p>A practical framework for reading the room, choosing a position and exercising judgement in executive communications, from boardrooms to public forums.</p>
   <a class="insight-read" href="/strategic-communication.html">Read the article &rarr;</a>
 </article>
 <article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/executive-speechwriting-600.webp" srcset="/images/insights/executive-speechwriting-600.webp 600w, /images/insights/executive-speechwriting-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Fountain pen resting on handwritten notes on a dark wooden writing desk" loading="lazy" decoding="async" />
   <p class="insight-category">Speechwriting</p>
   <h2><a href="/executive-speechwriting.html">Writing a speech for the boardroom</a></h2>
   <p>Prepare a consequential board meeting speech with a clear decision, disciplined argument, honest treatment of risk and a natural spoken delivery.</p>
   <a class="insight-read" href="/executive-speechwriting.html">Read the article &rarr;</a>
 </article>
 <article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/executive-interview-preparation-600.webp" srcset="/images/insights/executive-interview-preparation-600.webp 600w, /images/insights/executive-interview-preparation-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Two professionals in conversation across a wooden table in a traditionally furnished room" loading="lazy" decoding="async" />
   <p class="insight-category">Leadership communications</p>
   <h2><a href="/executive-interview-preparation.html">The executive interview: judgement under scrutiny</a></h2>
   <p>A structured approach to executive interview preparation: understand the role, evidence your judgement, answer difficult questions and retain your own voice.</p>

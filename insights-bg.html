@@ -259,6 +259,33 @@
   .insight-index { max-width:100%; }
 }
 </style>
+<style>
+/* Editorial photography: intrinsic sizes reserve space before each image loads. */
+.insight-card .insight-card-photo {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  margin:0 0 22px;
+  background:var(--navy);
+}
+.insight-feature-photo {
+  margin:10px 0 28px;
+}
+.insight-feature-photo img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  background:var(--navy);
+}
+@media (max-width:780px) {
+  .insight-card .insight-card-photo { margin-bottom:18px; }
+  .insight-feature-photo { margin-bottom:22px; }
+}
+</style>
 </head>
 <body>
 
@@ -296,18 +323,21 @@
 </section><div class="page-body"><div class="page-body-inner insight-index">
     <p class="intro-copy">Избрани анализи и практически насоки за изкуството на стратегическата комуникация, преценката и словото в ситуации с висока отговорност.</p>
     <div class="insight-grid"><article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/strategic-communication-600.webp" srcset="/images/insights/strategic-communication-600.webp 600w, /images/insights/strategic-communication-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Зала за срещи с дървена ламперия, полирана маса, кожени кресла и високи прозорци" loading="lazy" decoding="async" />
   <p class="insight-category">Стратегически комуникации</p>
   <h2><a href="/strategic-communication-bg.html">Стратегическата комуникация започва преди първата дума</a></h2>
   <p>Практическа рамка за разпознаване на комуникационната среда, позициониране и развиване на самостоятелна преценка в работата на ръководители.</p>
   <a class="insight-read" href="/strategic-communication-bg.html">Прочетете анализа &rarr;</a>
 </article>
 <article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/executive-speechwriting-600.webp" srcset="/images/insights/executive-speechwriting-600.webp 600w, /images/insights/executive-speechwriting-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Писалка върху ръкописни бележки на бюро от тъмно дърво" loading="lazy" decoding="async" />
   <p class="insight-category">Писане на речи</p>
   <h2><a href="/executive-speechwriting-bg.html">Как се подготвя реч пред управителен съвет</a></h2>
   <p>Практически принципи за подготовка на реч пред управителен съвет: ясно решение, убедителна аргументация, отчитане на рисковете и естествено изнасяне.</p>
   <a class="insight-read" href="/executive-speechwriting-bg.html">Прочетете анализа &rarr;</a>
 </article>
 <article class="insight-card">
+  <img class="insight-card-photo" src="/images/insights/executive-interview-preparation-600.webp" srcset="/images/insights/executive-interview-preparation-600.webp 600w, /images/insights/executive-interview-preparation-1200.webp 1200w" sizes="(max-width: 780px) calc(100vw - 48px), (max-width: 1050px) 29vw, 290px" width="600" height="400" alt="Двама професионалисти разговарят край дървена маса в елегантно обзаведена стая" loading="lazy" decoding="async" />
   <p class="insight-category">Лидерски комуникации</p>
   <h2><a href="/executive-interview-preparation-bg.html">Интервюто за ръководна позиция: преценка под натиск</a></h2>
   <p>Практическа подготовка за интервю за ръководна позиция — анализ на ролята, доказателства за опита, трудни въпроси и автентично изразяване.</p>
