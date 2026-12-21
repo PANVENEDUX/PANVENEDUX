@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Business Strategy Consultant, London &amp; UK | PANVENEDUX</title>
-  <meta name="description" content="Advisory for mergers, restructures, leadership transitions and market entry. Strategy, governance and decision architecture. Sessions from €250, book online." />
+  <meta name="description" content="Independent business strategy and board advisory for mergers, restructures, leadership transitions, governance and market entry. Paid sessions €250/hour." />
   <link rel="alternate" hreflang="en" href="https://panvenedux.com/consulting.html" />
   <link rel="alternate" hreflang="bg" href="https://panvenedux.com/consulting-bg.html" />
   <link rel="alternate" hreflang="x-default" href="https://panvenedux.com/consulting.html" />
@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23001830'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='18' fill='%23C9A84C'>P</text></svg>" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -761,42 +761,100 @@
       footer { padding: 48px 24px; text-align: center; }
     }
 
-  </style>
+  
+    .consultant-reference a { color:var(--gold-light); text-decoration:underline; text-underline-offset:4px; }
+</style>
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://panvenedux.com/consulting.html" />
   <meta property="og:title" content="Business Strategy Consultant, London &amp; UK | PANVENEDUX" />
-  <meta property="og:description" content="Advisory for mergers, restructures, leadership transitions and market entry. Strategy, governance and decision architecture. Sessions from €250, book online." />
+  <meta property="og:description" content="Independent business strategy and board advisory for mergers, restructures, leadership transitions, governance and market entry. Paid sessions €250/hour." />
   <meta property="og:image" content="https://panvenedux.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PANVENEDUX – Strategic Consultancy" />
   <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="bg_BG" />
   <meta property="og:site_name" content="PANVENEDUX" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Business Strategy Consultant, London &amp; UK | PANVENEDUX" />
-  <meta name="twitter:description" content="Advisory for mergers, restructures, leadership transitions and market entry. Strategy, governance and decision architecture. Sessions from €250, book online." />
+  <meta name="twitter:description" content="Independent business strategy and board advisory for mergers, restructures, leadership transitions, governance and market entry. Paid sessions €250/hour." />
   <meta name="twitter:image" content="https://panvenedux.com/og-image.jpg" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Strategic Business Consulting",
-  "description": "Advisory for mergers, restructures, leadership transitions and market entry: strategy, governance and decision architecture.",
-  "url": "https://panvenedux.com/consulting.html",
-  "provider": {
-    "@type": "ProfessionalService",
-    "@id": "https://panvenedux.com/#organization",
-    "name": "PANVENEDUX",
-    "url": "https://panvenedux.com/"
-  },
-  "areaServed": [
-    {"@type": "Country", "name": "Bulgaria"},
-    {"@type": "Country", "name": "United Kingdom"}
-  ],
-  "offers": [
+  "@graph": [
     {
-      "@type": "Offer",
-      "name": "Advisory session (per hour)",
-      "price": "250",
-      "priceCurrency": "EUR",
-      "url": "https://panvenedux.com/consulting.html"
+      "@type": "WebPage",
+      "@id": "https://panvenedux.com/consulting.html#webpage",
+      "url": "https://panvenedux.com/consulting.html",
+      "name": "Business Strategy Consultant, London & UK | PANVENEDUX",
+      "description": "Independent business strategy and board advisory for mergers, restructures, leadership transitions, governance and market entry. Paid sessions €250/hour.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://panvenedux.com/#website"
+      },
+      "about": {
+        "@id": "https://panvenedux.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://panvenedux.com/consulting.html#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://panvenedux.com/consulting.html#service",
+      "name": "Strategic Business Consulting",
+      "description": "Independent business strategy and board advisory for mergers, restructures, leadership transitions, governance and market entry. Paid sessions €250/hour.",
+      "url": "https://panvenedux.com/consulting.html",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://panvenedux.com/#organization",
+        "name": "PANVENEDUX",
+        "url": "https://panvenedux.com/"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Bulgaria"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        }
+      ],
+      "serviceType": [
+        "Business strategy consulting",
+        "Corporate governance and board advisory",
+        "Organisational restructuring"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "@id": "https://panvenedux.com/consulting.html#paid-session",
+          "name": "Private advisory session (per hour)",
+          "price": "250",
+          "priceCurrency": "EUR",
+          "url": "https://panvenedux.com/consulting.html",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 250,
+            "priceCurrency": "EUR",
+            "unitCode": "HUR",
+            "unitText": "hour"
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://panvenedux.com/consulting.html#free-consultation",
+          "name": "Free 30-minute consultation",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "url": "https://panvenedux.com/consulting.html"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://panvenedux.com/consulting.html#webpage"
+      }
     }
   ]
 }
@@ -829,6 +887,8 @@
   </div>
 </header>
 
+<main id="main-content">
+
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-inner">
@@ -845,7 +905,7 @@
 <!-- ── WHAT WE DO ── -->
 <section class="section">
   <div class="section-inner">
-    <span class="section-label">What We Do</span>
+    <span class="section-label">Business Strategy &amp; Board Advisory</span>
     <h2>We work where <em>the stakes are highest</em></h2>
     <p>
       PANVENEDUX advises boards, executive teams, and owners on the structural decisions that determine whether organisations endure. We do not write reports and disappear. We are present through the full arc of transformation — accountable for outcomes, invested in your organisation's resilience.
@@ -905,7 +965,7 @@
 <!-- ── CONSULTANT ── -->
 <section class="consultant-section">
   <div class="consultant-inner">
-    <img src="/image-2.jpg" alt="Mario Pokrovski" style="width:180px;height:216px;object-fit:cover;object-position:center top;border-radius:2px;" />
+    <img src="/image-2.jpg" width="480" height="640" loading="lazy" decoding="async" alt="Mario Pokrovski" style="width:180px;height:216px;object-fit:cover;object-position:center top;border-radius:2px;" />
     <div class="consultant-text">
       <span class="section-label">The Consultant</span>
       <h2>Mario Pokrovski</h2>
@@ -916,6 +976,7 @@
         Engagements are conducted on a retained or project basis. Mario works with a limited number of clients at any one time to preserve the quality of engagement that each situation demands.
       </p>
       <p class="consultant-name">— Mario Pokrovski, PANVENEDUX</p>
+        <p class="consultant-reference"><a href="/about.html">About Mario Pokrovski &rarr;</a></p>
     </div>
   </div>
 </section>
@@ -964,6 +1025,8 @@
 </section>
 
 <!-- ── FOOTER ── -->
+</main>
+
 <footer class="lp-footer">
   <p>&copy; 2026 PANVENEDUX. All rights reserved.</p>
   <p>Tel: <a href="tel:+447498982822">+44 7498 982822</a></p>
