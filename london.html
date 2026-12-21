@@ -886,6 +886,18 @@
   ]
 }
 </script>
+<style>
+/* Fit the six primary navigation links on intermediate screens. */
+@media (min-width:769px) and (max-width:1080px) {
+  .header-inner { padding-left:24px; padding-right:24px; }
+  nav ul { gap:20px; }
+  nav ul li a { letter-spacing:0.11em; }
+}
+@media (max-width:768px) and (max-height:720px) {
+  nav ul.show { gap:20px; padding:56px 16px 30px; justify-content:flex-start; height:100dvh; overflow-y:auto; }
+}
+</style>
+<style>.practice-reading { font-size:.85rem; margin:14px 0 24px; }.practice-reading a { color:var(--navy); text-decoration:underline; text-underline-offset:4px; text-decoration-color:#9c782b; }</style>
 </head>
 <body>
 
@@ -907,7 +919,8 @@
             <a href="/london.html" class="active">Strategic Communications &amp; Speechwriting</a>
           </div>
         </li>
-          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/insights.html">Insights</a></li>
+      <li><a href="/contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -951,6 +964,7 @@
         </div>
       </div>
       <p>Sessions are tailored to your experience and ambitions, with carefully selected readings, discussion and practical exercises. We may work through interviews, difficult conversations, boardroom exchanges or public appearances — not simply to refine a response, but to understand the principles behind it.</p>
+      <p class="practice-reading">From our insights: <a href="/strategic-communication.html">Strategic communication begins before you speak</a> · <a href="/executive-interview-preparation.html">The executive interview: judgement under scrutiny</a></p>
       <a href="#pricing" class="cta-btn">See Pricing</a>
     </div>
   </section>
@@ -991,6 +1005,7 @@
         <li>Award ceremonies and diplomatic occasions</li>
         <li>Wedding speeches, eulogies and private tributes</li>
       </ul>
+      <p class="practice-reading">From our insights: <a href="/executive-speechwriting.html">Writing a speech for the boardroom</a></p>
       <a href="#pricing" class="cta-btn">See Pricing</a>
     </div>
   </section>

@@ -111,4 +111,69 @@
     <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/privacy-bg.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/privacy.html"/>
   </url>
+
+  <url>
+    <loc>https://panvenedux.com/insights.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/insights-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/insights.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/insights-bg.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/insights-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/insights.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/strategic-communication.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/strategic-communication.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/strategic-communication-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/strategic-communication.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/strategic-communication-bg.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/strategic-communication.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/strategic-communication-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/strategic-communication.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/executive-speechwriting.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/executive-speechwriting.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/executive-speechwriting-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/executive-speechwriting.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/executive-speechwriting-bg.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/executive-speechwriting.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/executive-speechwriting-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/executive-speechwriting.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/executive-interview-preparation.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/executive-interview-preparation.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/executive-interview-preparation-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/executive-interview-preparation.html"/>
+  </url>
+
+  <url>
+    <loc>https://panvenedux.com/executive-interview-preparation-bg.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://panvenedux.com/executive-interview-preparation.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://panvenedux.com/executive-interview-preparation-bg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://panvenedux.com/executive-interview-preparation.html"/>
+  </url>
+
 </urlset>

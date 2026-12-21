@@ -898,6 +898,18 @@
   ]
 }
 </script>
+<style>
+/* Fit the six primary navigation links on intermediate screens. */
+@media (min-width:769px) and (max-width:1080px) {
+  .header-inner { padding-left:24px; padding-right:24px; }
+  nav ul { gap:20px; }
+  nav ul li a { letter-spacing:0.11em; }
+}
+@media (max-width:768px) and (max-height:720px) {
+  nav ul.show { gap:20px; padding:56px 16px 30px; justify-content:flex-start; height:100dvh; overflow-y:auto; }
+}
+</style>
+<style>.practice-reading { font-size:.85rem; margin:14px 0 24px; }.practice-reading a { color:var(--navy); text-decoration:underline; text-underline-offset:4px; text-decoration-color:#9c782b; }</style>
 </head>
 <body>
 
@@ -919,7 +931,8 @@
             <a href="/london-bg.html" class="active">Стратегически комуникации и писане на речи</a>
           </div>
         </li>
-          <li><a href="/contact-bg.html">Контакт</a></li>
+          <li><a href="/insights-bg.html">Анализи</a></li>
+      <li><a href="/contact-bg.html">Контакт</a></li>
         </ul>
       </nav>
     </div>
@@ -963,6 +976,7 @@
         </div>
       </div>
       <p>Сесиите са съобразени с вашия опит и амбиции и включват внимателно подбрана литература, дискусии и практически упражнения. Можем да разглеждаме интервюта, трудни разговори, ситуации в управителни съвети или публични изяви — не просто за да усъвършенстваме даден отговор, а за да разберем принципите зад него.</p>
+      <p class="practice-reading">От нашите анализи: <a href="/strategic-communication-bg.html">Стратегическата комуникация започва преди първата дума</a> · <a href="/executive-interview-preparation-bg.html">Интервюто за ръководна позиция: преценка под натиск</a></p>
       <a href="#pricing" class="cta-btn">Вижте цените</a>
     </div>
   </section>
@@ -1003,6 +1017,7 @@
         <li>Церемонии по награждаване и дипломатически поводи</li>
         <li>Сватбени речи, възпоменателни и лични слова</li>
       </ul>
+      <p class="practice-reading">От нашите анализи: <a href="/executive-speechwriting-bg.html">Как се подготвя реч пред управителен съвет</a></p>
       <a href="#pricing" class="cta-btn">Вижте цените</a>
     </div>
   </section>

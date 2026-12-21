@@ -859,6 +859,17 @@
   ]
 }
 </script>
+<style>
+/* Fit the six primary navigation links on intermediate screens. */
+@media (min-width:769px) and (max-width:1080px) {
+  .header-inner { padding-left:24px; padding-right:24px; }
+  nav ul { gap:20px; }
+  nav ul li a { letter-spacing:0.11em; }
+}
+@media (max-width:768px) and (max-height:720px) {
+  nav ul.show { gap:20px; padding:56px 16px 30px; justify-content:flex-start; height:100dvh; overflow-y:auto; }
+}
+</style>
 </head>
 <body>
 
@@ -878,7 +889,8 @@
             <a href="/london.html">Strategic Communications &amp; Speechwriting</a>
           </div>
         </li>
-        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/insights.html">Insights</a></li>
+      <li><a href="/contact.html">Contact</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
