@@ -6,6 +6,8 @@
   <title>Business Strategy Consultant, London &amp; UK | PANVENEDUX</title>
   <meta name="description" content="Advisory for mergers, restructures, leadership transitions and market entry. Strategy, governance and decision architecture. Sessions from €250, book online." />
   <link rel="alternate" hreflang="en" href="https://panvenedux.com/consulting.html" />
+  <link rel="alternate" hreflang="bg" href="https://panvenedux.com/consulting-bg.html" />
+  <link rel="alternate" hreflang="x-default" href="https://panvenedux.com/consulting.html" />
   <link rel="canonical" href="https://panvenedux.com/consulting.html" />
 
   <!-- GA4 -->
@@ -966,6 +968,7 @@
   <p>&copy; 2026 PANVENEDUX. All rights reserved.</p>
   <p>Tel: <a href="tel:+447498982822">+44 7498 982822</a></p>
   <p><a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/privacy.html#cookies">Cookie Policy</a> &nbsp;·&nbsp; <a href="/contact.html">Contact</a></p>
+  <p><a href="/consulting.html" lang="en" hreflang="en" aria-current="page">English</a> &nbsp;|&nbsp; <a href="/consulting-bg.html" lang="bg" hreflang="bg">Български</a></p>
 </footer>
 
 <!-- ── COOKIE BANNER ── -->
@@ -988,7 +991,7 @@
     this.classList.toggle('open', open);
   });
 
-  document.querySelectorAll('#nav-menu a').forEach(function(a) {
+  document.querySelectorAll('#nav-menu a:not([href="#"])').forEach(function(a) {
     a.addEventListener('click', function() {
       document.getElementById('nav-menu').classList.remove('show');
       document.getElementById('hamburger').classList.remove('open');
